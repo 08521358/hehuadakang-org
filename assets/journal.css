@@ -35,7 +35,7 @@
 .t-journal .kicker{font-size:12px;letter-spacing:.32em;color:var(--c,var(--accent))}
 
 /* 首頁上排三欄 */
-.j-top{display:grid;grid-template-columns:250px minmax(0,1fr) 290px;gap:34px;padding-top:30px;align-items:stretch}
+.j-top{display:grid;grid-template-columns:280px minmax(0,1fr) 330px;gap:38px;padding-top:30px;align-items:stretch}
 .j-left{display:flex;flex-direction:column;gap:26px;min-width:0}
 .j-left .c-std{text-align:center}
 .j-left .c-title{font-size:20px;font-weight:700;margin-top:6px}
