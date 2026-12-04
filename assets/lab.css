@@ -1,0 +1,90 @@
+/* 保健美妝研究室（hehuadakang.org）：淺灰底、白色圓角卡片的研究平台風格 */
+:root{
+  --bg:#f2f4f3; --card:#ffffff; --ink:#18211d; --ink-body:#26302b; --ink-soft:#4d5853; --muted:#7a847f; --line:#e3e7e5;
+  --brand:#2d6442; --accent:#d97f28; --note-bg:#f2f6f3;
+  --top-bg:#163322; --top-ink:#d7e5dc; --ft-bg:#163322; --ft-ink:#c9d8cf;
+  --radius:16px; --radius-img:12px;
+}
+
+/* 頁首 */
+.hd{background:#fff;border-bottom:1px solid var(--line)}
+.hd-row{display:flex;align-items:center;gap:24px;padding-top:14px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:44px;height:44px}
+.brand b{display:block;font-size:23px;font-weight:900;letter-spacing:.04em;line-height:1.2;color:var(--ink)}
+.brand small{display:block;font-size:11.5px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
+.hd-tag{flex:1;margin:0;font-size:13.5px;color:var(--muted);padding-left:20px;border-left:1px solid var(--line)}
+.util{display:flex;gap:10px}
+.util a{font-size:13.5px;font-weight:700;padding:7px 14px;border-radius:99px;background:var(--bg)}
+.util a.ext{background:var(--brand);color:#fff}
+.util a.ext:hover{background:#245036;color:#fff}
+.hd .nav{border-top:1px solid var(--line)}
+.nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.nav .wrap::-webkit-scrollbar{display:none}
+.nav a{display:inline-block;padding:11px 14px;font-size:15px;font-weight:500;color:var(--ink-soft);border-bottom:3px solid transparent}
+.nav a:hover{color:var(--brand)}
+.nav a.on{color:var(--brand);font-weight:700;border-bottom-color:var(--brand)}
+
+/* 分類標籤：膠囊 */
+.t-lab .kicker{background:#eef3f0;background:color-mix(in srgb,var(--c,var(--brand)) 11%,#fff);padding:2px 11px;border-radius:99px;font-size:12.5px}
+.t-lab .kicker:hover{text-decoration:none;filter:brightness(.96)}
+
+/* 首頁三欄 */
+.home3{display:grid;grid-template-columns:210px minmax(0,1fr) 300px;gap:28px;align-items:stretch;padding-top:28px}
+.col-left,.col-right{display:flex;flex-direction:column;gap:20px;min-width:0}
+.col-main{min-width:0}
+.cat-box h2{font-size:20px;font-weight:900;margin-bottom:10px}
+.cat-box ul{list-style:none;margin:0;padding:0}
+.cat-box a{display:flex;align-items:center;gap:10px;padding:8px 6px;border-radius:8px;font-size:15px;color:var(--ink-soft)}
+.cat-box a:hover{background:var(--bg);color:var(--c)}
+.cat-box .dot{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.cat-box em{margin-left:auto;font-style:normal;font-size:12px;color:var(--muted);background:var(--bg);border-radius:99px;padding:0 8px}
+.intro-box p{font-size:13.5px;color:var(--ink-soft);margin:0 0 8px;line-height:1.7}
+.intro-box a{font-size:13.5px;font-weight:700;color:var(--brand)}
+.sec-head h2{display:flex;align-items:center;gap:10px}
+.sec-head h2::before{content:"";width:5px;height:20px;border-radius:3px;background:var(--c,var(--brand))}
+
+/* 頭條卡 */
+.c-feat{background:var(--card);border-radius:var(--radius);padding:12px;margin-bottom:24px;box-shadow:0 1px 2px rgba(20,40,30,.04)}
+.c-feat .c-img{border-radius:var(--radius-img)}
+.c-feat .c-body{padding:16px 10px 8px}
+.c-feat .c-title{font-size:27px;font-weight:900;margin-top:10px}
+.c-feat .c-sum{font-size:16px}
+
+/* 一般卡 */
+.c-std{background:var(--card);border-radius:var(--radius);padding:10px;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(20,40,30,.04)}
+.c-std .c-img{border-radius:var(--radius-img)}
+.c-std .c-body{padding:12px 8px 6px;display:flex;flex-direction:column;flex:1}
+.c-std .c-title{font-size:17.5px;font-weight:700;margin-top:8px}
+.c-std .c-sum{font-size:14.5px;-webkit-line-clamp:2}
+.c-std .meta{margin-top:auto;padding-top:10px}
+
+/* 分類區塊 */
+.cat-row{margin-top:36px}
+
+/* 文章頁、列表頁 */
+.t-lab .post-main{background:var(--card);border-radius:var(--radius);padding:30px 36px 34px}
+.t-lab .page-body{background:var(--card);border-radius:var(--radius);padding:26px 32px 30px}
+.t-lab .c-row{background:var(--card);border-radius:var(--radius);padding:14px;border:0;margin-bottom:16px}
+.t-lab .c-row:first-child{padding-top:14px}
+.t-lab .c-row .c-body{padding:4px 6px 0 0}
+.t-lab .rank-box .sec-head h2{font-size:17px}
+
+@media (max-width:1099px){
+  .home3{grid-template-columns:minmax(0,1fr) 300px}
+  .col-left{display:none}
+  .hd-tag{display:none}
+}
+@media (max-width:820px){
+  .home3{grid-template-columns:1fr}
+  .t-lab .post-main{padding:22px 18px 26px}
+  .t-lab .page-body{padding:20px 18px}
+  .c-feat .c-title{font-size:22px}
+}
+@media (max-width:600px){
+  .hd-row{flex-wrap:wrap;gap:10px}
+  .brand b{font-size:20px}
+  .util{width:100%}
+  .util a{flex:1;text-align:center}
+  .t-lab .post-main{border-radius:0;margin:0 -16px;padding:20px 16px}
+}

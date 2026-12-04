@@ -1,0 +1,140 @@
+/* 共好手札（hehuadakang.com）：白底、宋體大標的雜誌編排風格 */
+:root{
+  --bg:#ffffff; --card:#f6f2ea; --ink:#1b1b19; --ink-body:#2a2a27; --ink-soft:#55534d; --muted:#8a867c; --line:#e4ded2;
+  --brand:#2f5d3f; --accent:#a4502a; --note-bg:#f6f2ea;
+  --top-bg:#1f3a2a; --top-ink:#d9e4dc; --ft-bg:#1f3a2a; --ft-ink:#cfdbd2;
+  --radius:4px; --radius-img:2px;
+  --serif:"Noto Serif TC","Source Han Serif TC","PMingLiU",serif;
+}
+.t-journal .c-title,.t-journal .post-head h1,.t-journal .page-head h1,.t-journal .content h2,.t-journal .content h3,
+.t-journal .mast-name b,.t-journal .j-label,.t-journal .j-sec-h,.t-journal .prevnext a,.t-journal .r-title{font-family:var(--serif)}
+
+/* 刊頭 */
+.mast{background:#fff}
+.mast-row{display:grid;grid-template-columns:220px 1fr 220px;align-items:center;gap:20px;padding-top:26px;padding-bottom:22px}
+.mast-side{display:flex;flex-direction:column;gap:4px;padding:6px 16px;font-size:12.5px;line-height:1.6;color:var(--ink-soft)}
+.mast-l{border-left:2px solid var(--ink);border-right:1px solid var(--line)}
+.mast-r{border-right:2px solid var(--ink);border-left:1px solid var(--line);text-align:right}
+.ms-k{font-size:11px;font-weight:700;letter-spacing:.3em;color:var(--accent)}
+.ms-t{font-family:var(--serif);font-size:14px;color:var(--ink);font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ms-more{font-size:11.5px;font-weight:700;letter-spacing:.1em}
+.mast-name{text-align:center}
+.mast-name b{display:block;font-size:56px;font-weight:900;letter-spacing:.12em;line-height:1.15;color:var(--ink)}
+.mast-name small{display:block;font-size:12px;letter-spacing:.42em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.mast .nav{border-top:1px solid var(--ink);border-bottom:4px double var(--ink)}
+.mast .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.nav-main{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;white-space:nowrap;margin:0 auto}
+.nav-main::-webkit-scrollbar{display:none}
+.nav-main a{padding:11px 16px;font-size:15px;font-weight:700;letter-spacing:.12em}
+.nav-main a.on{color:var(--accent)}
+.nav-main a.on::after{content:" ▸";font-size:11px}
+.nav-util{display:flex;gap:14px;font-size:12.5px;font-weight:700;letter-spacing:.08em;white-space:nowrap}
+.nav-util a.ext{color:var(--accent)}
+
+/* 分類標籤：字距拉開的小字 */
+.t-journal .kicker{font-size:12px;letter-spacing:.32em;color:var(--c,var(--accent))}
+
+/* 首頁上排三欄 */
+.j-top{display:grid;grid-template-columns:250px minmax(0,1fr) 290px;gap:34px;padding-top:30px;align-items:stretch}
+.j-left{display:flex;flex-direction:column;gap:26px;min-width:0}
+.j-left .c-std{text-align:center}
+.j-left .c-title{font-size:20px;font-weight:700;margin-top:6px}
+.j-hero{text-align:center;min-width:0}
+.j-hero .c-img img{aspect-ratio:16/10}
+.j-hero-body{padding:22px 10px 0}
+.j-hero .c-title{font-size:36px;font-weight:900;line-height:1.35;margin:10px 0 0}
+.j-hero .c-sum{font-size:17px;max-width:560px;margin:14px auto 0;-webkit-line-clamp:4}
+.j-arrow{display:block;font-size:26px;color:var(--accent);margin:8px 0 2px}
+.j-mid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:30px;padding-top:26px;border-top:1px solid var(--line)}
+.j-mid .c-title{font-size:19px;font-weight:700;margin-top:6px}
+.j-mid .meta{justify-content:center;font-size:11.5px;letter-spacing:.12em}
+.j-mid .c-img{border-radius:0}
+.j-hero .meta,.j-left .meta,.c-circle .meta,.c-trend .meta{justify-content:center;font-size:11.5px;letter-spacing:.14em}
+.j-right{display:flex;flex-direction:column;gap:26px;min-width:0}
+.j-trend{background:var(--card);padding:22px 20px 10px}
+.j-label{display:flex;align-items:center;justify-content:center;gap:14px;font-size:22px;font-weight:900;letter-spacing:.2em;margin-bottom:12px}
+.j-label::before,.j-label::after{content:"";width:28px;border-top:3px double var(--ink)}
+.c-trend{text-align:center;padding:14px 0 18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='8' viewBox='0 0 80 8'%3E%3Cpath d='M0 4 Q5 0 10 4 T20 4 T30 4 T40 4 T50 4 T60 4 T70 4 T80 4' fill='none' stroke='%23a4502a' stroke-width='1.2'/%3E%3C/svg%3E") center bottom no-repeat}
+.c-trend:last-child{background:none}
+.c-trend .c-title{font-size:16.5px;font-weight:700;margin-top:6px}
+
+/* 精選 */
+.j-featured{margin-top:46px;padding:0 0 34px;background:var(--card);border-top:1px solid var(--line)}
+.j-label-box{width:max-content;margin:-1px auto 26px;padding:10px 26px;background:#fff;border:1px solid var(--line);border-top:0;font-size:20px}
+.j-label-box::before,.j-label-box::after{width:16px}
+.j-circles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;padding:0 30px}
+.c-circle{text-align:center}
+.c-circle .c-img{width:150px;height:150px;border-radius:50%;margin:0 auto 14px;border:4px solid #fff;box-shadow:0 0 0 1px var(--line)}
+.c-circle .c-img img{width:100%;height:100%;aspect-ratio:1;object-fit:cover}
+.c-circle .c-title{font-size:16.5px;font-weight:700;margin-top:6px}
+
+/* 分類欄 */
+.j-secs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:10px}
+.j-sec{padding:0 22px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:30px}
+.j-sec:first-child{border-left:0;padding-left:0}
+.j-sec:last-child{padding-right:0}
+.j-sec-h{display:flex;flex-direction:column;align-items:center;font-size:24px;font-weight:900;letter-spacing:.16em;color:var(--c);position:relative;padding-bottom:6px}
+.j-sec-h::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px solid var(--c);z-index:0}
+.j-sec-h a{position:relative;z-index:1;background:#fff;padding:0 12px}
+.j-sec-h::after{content:"↓";font-family:system-ui;font-size:18px;line-height:1}
+.j-sec .c-std{text-align:center}
+.j-sec .c-title{font-size:19px;font-weight:700;margin-top:6px}
+.j-sec .c-sum{font-size:14px;-webkit-line-clamp:3}
+.j-sec .meta{justify-content:center;font-size:11.5px;letter-spacing:.12em}
+.j-hero .c-img,.j-left .c-img,.j-sec .c-img{border-radius:0}
+
+/* 文章頁 */
+.t-journal .crumb{justify-content:center;letter-spacing:.1em}
+.t-journal .post-head{text-align:center;padding-top:6px}
+.t-journal .post-head h1{font-size:38px;font-weight:900;line-height:1.38}
+.t-journal .post-head .dek{font-size:18.5px;max-width:640px;margin-left:auto;margin-right:auto}
+.t-journal .byline{justify-content:center;letter-spacing:.06em}
+.t-journal .content h2{border-left:0;padding-left:0;text-align:left}
+.t-journal .content h2::after{content:"";display:block;width:40px;border-top:3px double var(--accent);margin-top:8px}
+.t-journal .content > p:first-child::first-letter{font-family:var(--serif);font-size:3.2em;float:left;line-height:1;margin:6px 10px 0 0;color:var(--accent);font-weight:900}
+.t-journal .rank li::before{font-family:var(--serif);color:var(--accent)}
+.t-journal .box{background:var(--card)}
+.t-journal .sec-head{justify-content:center}
+.t-journal .sec-head h2{font-family:var(--serif);letter-spacing:.2em;display:flex;align-items:center;gap:14px}
+.t-journal .sec-head h2::before,.t-journal .sec-head h2::after{content:"";width:28px;border-top:3px double var(--ink)}
+.t-journal .rank-box .sec-head h2{font-size:17px}
+.t-journal .more .c-std{text-align:center}
+.t-journal .more .c-title{font-size:19px;font-weight:700}
+.t-journal .more .meta{justify-content:center}
+.t-journal .page-head{text-align:center}
+.t-journal .page-head h1{font-size:40px;letter-spacing:.12em}
+.t-journal .kicker-plain{color:var(--accent);letter-spacing:.4em}
+.t-journal .c-row .c-title{font-size:23px;font-weight:700}
+.t-journal .ad-house{background:linear-gradient(160deg,#233f2e,#2f5d3f 60%,#3f6f4c)}
+.t-journal .ah-cta{background:var(--accent)}
+
+@media (max-width:1099px){
+  .mast-row{grid-template-columns:1fr}
+  .mast-side{display:none}
+  .mast-name b{font-size:44px}
+  .j-top{grid-template-columns:minmax(0,1fr) 280px}
+  .j-left{grid-column:1/-1;order:3;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .j-left .ad{display:none}
+  .j-secs{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}
+  .j-sec:nth-child(3){border-left:0;padding-left:0}
+  .j-circles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nav-util{display:none}
+}
+@media (max-width:820px){
+  .j-top{grid-template-columns:1fr}
+  .j-hero .c-title{font-size:28px}
+  .t-journal .post-head h1{font-size:29px}
+  .mast-name b{font-size:36px;letter-spacing:.08em}
+}
+@media (max-width:600px){
+  .j-mid{grid-template-columns:1fr}
+  .mast-row{padding-top:18px;padding-bottom:14px}
+  .mast-name b{font-size:30px}
+  .mast-name small{font-size:10px;letter-spacing:.24em}
+  .j-left{grid-template-columns:1fr}
+  .j-secs{grid-template-columns:1fr}
+  .j-sec{border-left:0;padding:0}
+  .j-circles{gap:22px 14px;padding:0 10px}
+  .c-circle .c-img{width:120px;height:120px}
+  .t-journal .page-head h1{font-size:30px}
+}
